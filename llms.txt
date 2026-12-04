@@ -1,0 +1,19 @@
+# tenant-shipment-desk-java
+
+> A Spring-style Java example for scoped logistics tenant credentials and shipment decisions.
+
+## What this repository proves
+
+User outcome: Shows one tenant credential boundary from provisioning through safe temporary-key lifecycle.
+Use case: tenant shipment access
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: auth.user.create, account.keys.create, account.keys.rotate, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/logistics/ShipmentDeskServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
